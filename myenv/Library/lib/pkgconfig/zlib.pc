@@ -1,0 +1,13 @@
+prefix=D:/AI ML Project/Telegram Chatbot/myenv/Library
+exec_prefix=D:/AI ML Project/Telegram Chatbot/myenv/Library
+libdir=D:/AI ML Project/Telegram Chatbot/myenv/Library/lib
+sharedlibdir=D:/AI ML Project/Telegram Chatbot/myenv/Library/lib
+includedir=D:/AI ML Project/Telegram Chatbot/myenv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
